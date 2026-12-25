@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" role="img" aria-label="AIM - Learn Live Lift Logo">
+  <defs>
+    <linearGradient id="aimGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="50%" stop-color="#C59B27" />
+      <stop offset="100%" stop-color="#A67C18" />
+    </linearGradient>
+    <linearGradient id="aimBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#113F9E" />
+      <stop offset="100%" stop-color="#09286E" />
+    </linearGradient>
+  </defs>
+
+  <!-- Split Faceted Gold Cross -->
+  <g fill="url(#aimGold)">
+    <!-- Top-Left Arm -->
+    <path d="M176 86 L102 86 L114 74 L162 74 L162 30 L176 18 Z" />
+    <!-- Top-Right Arm -->
+    <path d="M184 86 L184 18 L198 30 L198 74 L246 74 L258 86 Z" />
+    <!-- Bottom-Left Arm -->
+    <path d="M176 94 L176 208 L162 196 L162 106 L114 106 L102 94 Z" />
+    <!-- Bottom-Right Arm -->
+    <path d="M184 94 L258 94 L246 106 L198 106 L198 196 L184 208 Z" />
+  </g>
+
+  <!-- Letter A (Royal Blue) -->
+  <path
+    fill="url(#aimBlue)"
+    fill-rule="evenodd"
+    d="M76 116 L98 116 L140 196 L119 196 L109 176 L65 176 L55 196 L34 196 Z M87 136 L72 162 L102 162 Z"
+  />
+
+  <!-- Letter M (Royal Blue) -->
+  <path
+    fill="url(#aimBlue)"
+    d="M220 116 L240 116 L273 166 L306 116 L326 116 L326 196 L308 196 L308 144 L273 194 L238 144 L238 196 L220 196 Z"
+  />
+
+  <!-- Tagline: LEARN • LIVE • LIFT -->
+  <text
+    x="180"
+    y="246"
+    text-anchor="middle"
+    font-family="'Segoe UI', 'Inter', Arial, sans-serif"
+    font-size="23"
+    font-weight="800"
+    letter-spacing="2.5"
+    fill="url(#aimGold)"
+  >LEARN<tspan fill="#0B3182"> • </tspan>LIVE<tspan fill="#0B3182"> • </tspan>LIFT</text>
+</svg>
