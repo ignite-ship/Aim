@@ -1,0 +1,40 @@
+{
+  "name": "AIM — Learn • Live • Lift",
+  "short_name": "AIM",
+  "description": "Helping people relate to, learn about, and be drawn near to Christ through daily devotionals, prayer, scripture memory, sermons, and community.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF8F5",
+  "theme_color": "#0B3182",
+  "categories": ["lifestyle", "education", "books"],
+  "icons": [
+    {
+      "src": "logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Daily Devotional",
+      "short_name": "Devotional",
+      "url": "./#devotionals",
+      "icons": [{ "src": "logo.svg", "sizes": "any", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "Prayer Wall",
+      "short_name": "Prayers",
+      "url": "./#prayer-wall",
+      "icons": [{ "src": "logo.svg", "sizes": "any", "type": "image/svg+xml" }]
+    },
+    {
+      "name": "Scripture Memory",
+      "short_name": "Scripture",
+      "url": "./#scripture-memory",
+      "icons": [{ "src": "logo.svg", "sizes": "any", "type": "image/svg+xml" }]
+    }
+  ]
+}
