@@ -1,0 +1,360 @@
+media:
+  - name: images
+    label: Images & Visuals
+    input: uploads/images
+    output: /uploads/images
+    categories: [image]
+  - name: media_av
+    label: Sermons (Audio & Video)
+    input: uploads/media
+    output: /uploads/media
+    categories: [audio, video]
+
+content:
+  - name: aim_content
+    label: AIM Content Manager
+    type: file
+    path: content.json
+    fields:
+      - name: siteSettings
+        label: Site Settings & Daily Spotlight
+        type: object
+        fields:
+          - name: siteName
+            label: Website Name
+            type: string
+            default: AIM
+            required: true
+          - name: tagline
+            label: Tagline
+            type: string
+            default: LEARN • LIVE • LIFT
+          - name: announcement
+            label: Top Announcement Banner
+            type: text
+          - name: dailyQuote
+            label: Daily Inspirational Quote
+            type: text
+            required: true
+          - name: dailyQuoteAuthor
+            label: Quote Author / Source
+            type: string
+          - name: dailyVerseRef
+            label: Verse of the Day Reference
+            type: string
+          - name: dailyVerseText
+            label: Verse of the Day Text
+            type: text
+
+      - name: devotionals
+        label: Daily Devotionals
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: ID
+            type: uuid
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: date
+            label: Date
+            type: date
+            required: true
+          - name: pillar
+            label: AIM Pillar
+            type: select
+            required: true
+            options:
+              values: [Learn, Live, Lift]
+          - name: category
+            label: Category
+            type: select
+            required: true
+            options:
+              values:
+                - Faith Foundations
+                - Prayer & Intimacy
+                - Peace & Comfort
+                - Purpose & Calling
+                - Relationships & Grace
+          - name: scripture
+            label: Key Scripture
+            type: string
+            required: true
+          - name: author
+            label: Author
+            type: string
+          - name: image
+            label: Cover Image
+            type: image
+            options:
+              media: images
+          - name: summary
+            label: Short Summary
+            type: text
+            required: true
+          - name: body
+            label: Full Devotional Reading
+            type: rich-text
+            required: true
+
+      - name: sermons
+        label: Sermons (Video & Audio)
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: ID
+            type: uuid
+          - name: title
+            label: Sermon Title
+            type: string
+            required: true
+          - name: speaker
+            label: Speaker
+            type: string
+            required: true
+          - name: date
+            label: Date
+            type: date
+          - name: mediaType
+            label: Format
+            type: select
+            required: true
+            options:
+              values:
+                - { value: video, label: Video }
+                - { value: audio, label: Audio }
+          - name: pillar
+            label: AIM Pillar
+            type: select
+            options:
+              values: [Learn, Live, Lift]
+          - name: category
+            label: Category
+            type: select
+            required: true
+            options:
+              values:
+                - Biblical Studies
+                - Gospel & Salvation
+                - Christian Living
+                - Worship & Prayer
+                - Leadership & Service
+          - name: duration
+            label: Duration (e.g. 28 min)
+            type: string
+          - name: thumbnail
+            label: Thumbnail Image
+            type: image
+            options:
+              media: images
+          - name: mediaFile
+            label: Upload Audio/Video File
+            type: file
+            options:
+              media: media_av
+              categories: [audio, video]
+          - name: externalUrl
+            label: Or Paste Video/Audio URL (YouTube / Vimeo / MP3)
+            type: string
+          - name: description
+            label: Sermon Notes
+            type: text
+
+      - name: quotes
+        label: Visuals & Inspirational Quotes
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: ID
+            type: uuid
+          - name: quote
+            label: Quote Text
+            type: text
+            required: true
+          - name: reference
+            label: Author / Scripture
+            type: string
+            required: true
+          - name: category
+            label: Category
+            type: select
+            options:
+              values:
+                - Hope & Encouragement
+                - Peace & Stillness
+                - Strength in Christ
+                - Love & Compassion
+          - name: image
+            label: Visual Image
+            type: image
+            options:
+              media: images
+          - name: caption
+            label: Reflection / Content
+            type: text
+
+      - name: scriptures
+        label: Scripture Memory Verses
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: ID
+            type: uuid
+          - name: reference
+            label: Reference (e.g. John 14:27)
+            type: string
+            required: true
+          - name: version
+            label: Translation
+            type: string
+            default: NIV
+          - name: category
+            label: Category
+            type: select
+            required: true
+            options:
+              values:
+                - Peace & Anxiety
+                - Identity in Christ
+                - Faith & Trust
+                - Strength & Courage
+                - Love & Forgiveness
+          - name: text
+            label: Verse Text
+            type: text
+            required: true
+          - name: reflection
+            label: Memory Tip
+            type: string
+
+      - name: groups
+        label: Community Small Groups
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: ID
+            type: uuid
+          - name: name
+            label: Group Name
+            type: string
+            required: true
+          - name: category
+            label: Focus Category
+            type: select
+            options:
+              values:
+                - Bible Study
+                - Prayer Circle
+                - Youth & Young Adults
+                - Family & Marriage
+                - New Believers
+          - name: leader
+            label: Group Leader
+            type: string
+          - name: schedule
+            label: Schedule
+            type: string
+            required: true
+          - name: format
+            label: Format (Online / In-Person / Hybrid)
+            type: string
+          - name: image
+            label: Group Photo
+            type: image
+            options:
+              media: images
+          - name: description
+            label: Description
+            type: text
+          - name: joinLink
+            label: Join / Contact Link
+            type: string
+
+      - name: events
+        label: Hosted Events
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: ID
+            type: uuid
+          - name: title
+            label: Event Title
+            type: string
+            required: true
+          - name: date
+            label: Event Date
+            type: date
+            required: true
+          - name: time
+            label: Time
+            type: string
+          - name: category
+            label: Category
+            type: select
+            options:
+              values:
+                - Worship Night
+                - Seminar & Teaching
+                - Community Outreach
+                - Fellowship Gathering
+          - name: location
+            label: Location / Stream Link
+            type: string
+            required: true
+          - name: image
+            label: Event Banner
+            type: image
+            options:
+              media: images
+          - name: description
+            label: Event Details
+            type: text
+          - name: rsvpLink
+            label: RSVP / Registration Link
+            type: string
+
+      - name: prayers
+        label: Prayer Wall (CMS Approved)
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: ID
+            type: uuid
+          - name: authorName
+            label: Name
+            type: string
+            default: Anonymous
+          - name: category
+            label: Category
+            type: select
+            options:
+              values:
+                - Healing & Health
+                - Guidance & Wisdom
+                - Family & Friends
+                - Praise & Thanksgiving
+                - Spiritual Growth
+          - name: request
+            label: Prayer Request
+            type: text
+            required: true
+          - name: date
+            label: Date
+            type: date
+          - name: prayerCount
+            label: Prayed Count
+            type: number
+            default: 1
+          - name: isAnswered
+            label: Answered Prayer / Praise Report?
+            type: boolean
+            default: false
