@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIM — Learn • Live • Lift</title>
+  <meta name="description" content="Relate to, learn about, and be drawn near to Christ through daily devotionals, prayer wall, scripture memory, video & audio sermons, quotes, small groups, and events." />
+  <meta name="theme-color" content="#0B3182" />
+
+  <!-- Favicon using AIM logo -->
+  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="apple-touch-icon" href="logo.svg" />
+
+  <!-- Installable PWA Manifest -->
+  <link rel="manifest" href="manifest.json" />
+
+  <!-- Peaceful, modern typography (falls back gracefully offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Separated Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement & Offline Status -->
+  <div id="announcementBar" class="announcement-bar" hidden></div>
+  <div id="offlineBanner" class="offline-banner" hidden>
+    You are currently offline — reading saved AIM content.
+  </div>
+
+  <!-- Sticky Header with Logo Beside AIM & Expandable Sub-Menu -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="AIM Home">
+        <img src="logo.svg" alt="AIM Cross Logo" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name" id="siteTitle">AIM</span>
+          <span class="brand-tagline" id="siteTagline">LEARN • LIVE • LIFT</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#devotionals">Devotionals</a>
+        <a href="#sermons">Sermons</a>
+        <a href="#prayer-wall">Prayer Wall</a>
+        <a href="#scripture-memory">Scripture</a>
+        <a href="#quotes">Quotes</a>
+        <a href="#groups-events">Community</a>
+
+        <!-- Clickable Expandable Sub-Menu Trigger -->
+        <button
+          type="button"
+          class="submenu-trigger"
+          id="subMenuToggle"
+          aria-expanded="false"
+          aria-controls="subMenuPanel"
+        >
+          Categories <span class="chevron" aria-hidden="true">▾</span>
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-icon" id="notifyBtn" title="Daily Reminder Notifications" aria-label="Notification settings">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+            <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+          </svg>
+        </button>
+        <button type="button" class="btn btn-gold btn-sm" id="installBtn" hidden>
+          Install App
+        </button>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mainNav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Expandable Sub-Menu Panel (Categorized by LEARN • LIVE • LIFT) -->
+    <div class="submenu-panel" id="subMenuPanel" hidden>
+      <div class="container submenu-grid">
+        <div class="submenu-col">
+          <h3 class="submenu-heading"><span class="pillar-dot learn"></span> LEARN — Grow in Truth</h3>
+          <button type="button" class="submenu-link" data-jump="#devotionals" data-category="Faith Foundations">Faith Foundations</button>
+          <button type="button" class="submenu-link" data-jump="#sermons" data-category="Biblical Studies">Biblical Studies</button>
+          <button type="button" class="submenu-link" data-jump="#scripture-memory" data-category="All">Scripture Memory Tools</button>
+          <button type="button" class="submenu-link" data-jump="#sermons" data-category="Gospel & Salvation">Gospel &amp; Salvation</button>
+        </div>
+        <div class="submenu-col">
+          <h3 class="submenu-heading"><span class="pillar-dot live"></span> LIVE — Walk with Christ</h3>
+          <button type="button" class="submenu-link" data-jump="#devotionals" data-category="Peace & Comfort">Peace &amp; Comfort</button>
+          <button type="button" class="submenu-link" data-jump="#devotionals" data-category="Prayer & Intimacy">Prayer &amp; Intimacy</button>
+          <button type="button" class="submenu-link" data-jump="#sermons" data-category="Christian Living">Christian Living</button>
+          <button type="button" class="submenu-link" data-jump="#quotes" data-category="Hope & Encouragement">Daily Quotes &amp; Visuals</button>
+        </div>
+        <div class="submenu-col">
+          <h3 class="submenu-heading"><span class="pillar-dot lift"></span> LIFT — Fellowship &amp; Service</h3>
+          <button type="button" class="submenu-link" data-jump="#prayer-wall" data-category="All">Interactive Prayer Wall</button>
+          <button type="button" class="submenu-link" data-jump="#groups-events" data-category="Groups">Community Small Groups</button>
+          <button type="button" class="submenu-link" data-jump="#groups-events" data-category="Events">Upcoming Hosted Events</button>
+          <button type="button" class="submenu-link" data-jump="#devotionals" data-category="Relationships & Grace">Relationships &amp; Grace</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero & Daily Spotlight -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">A Peaceful Space to Draw Near to Christ</span>
+          <h1>Learn His Word. Live His Grace. Lift One Another.</h1>
+          <p class="hero-lead">
+            Explore daily devotionals, audio and video sermons, scripture memory tools, uplifting visuals, and a welcoming prayer community — available online and offline.
+          </p>
+
+          <!-- Global Quick Search -->
+          <div class="search-box" role="search">
+            <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="globalSearch"
+              placeholder="Search devotionals, sermons, verses, prayers, quotes, events..."
+              aria-label="Search all AIM resources"
+            />
+            <button type="button" id="clearSearchBtn" class="search-clear" hidden aria-label="Clear search">&times;</button>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#devotionals" class="btn btn-primary">Read Today’s Devotional</a>
+            <a href="#prayer-wall" class="btn btn-outline">Open Prayer Wall</a>
+          </div>
+        </div>
+
+        <!-- Daily Verse & Quote Card -->
+        <aside class="spotlight-card" aria-label="Daily Inspiration">
+          <div class="spotlight-badge">Verse of the Day</div>
+          <blockquote class="spotlight-verse" id="dailyVerseText">
+            “Come unto me, all ye that labour and are heavy laden, and I will give you rest.”
+          </blockquote>
+          <p class="spotlight-ref" id="dailyVerseRef">Matthew 11:28 (KJV)</p>
+          <hr class="spotlight-divider" />
+          <div class="spotlight-quote-label">Daily Reflection Quote</div>
+          <p class="spotlight-quote" id="dailyQuoteText"></p>
+          <p class="spotlight-author" id="dailyQuoteAuthor"></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Instant Global Search Results Panel -->
+    <section id="searchResultsSection" class="section search-results-section" hidden>
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <h2>Search Results</h2>
+            <p id="searchResultsMeta" class="section-subtitle"></p>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="closeSearchResults">Clear Search</button>
+        </div>
+        <div id="searchResultsGrid" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- Quick Category Pillars Bar -->
+    <section class="pillars-bar" aria-label="Explore by Pillar">
+      <div class="container pillars-row">
+        <button type="button" class="pillar-card" data-jump="#devotionals" data-pillar="Learn">
+          <span class="pillar-pill learn">LEARN</span>
+          <strong>Devotionals &amp; Teachings</strong>
+          <span>Build rooted biblical understanding</span>
+        </button>
+        <button type="button" class="pillar-card" data-jump="#scripture-memory" data-pillar="Live">
+          <span class="pillar-pill live">LIVE</span>
+          <strong>Scripture &amp; Daily Quotes</strong>
+          <span>Practice peace in every moment</span>
+        </button>
+        <button type="button" class="pillar-card" data-jump="#prayer-wall" data-pillar="Lift">
+          <span class="pillar-pill lift">LIFT</span>
+          <strong>Prayer &amp; Community</strong>
+          <span>Encourage and grow together</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 1. Daily Devotionals -->
+    <section id="devotionals" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Daily Nourishment</span>
+          <h2>Daily Devotionals</h2>
+          <p>Short, Christ-centered reflections to anchor your morning and quiet your evening.</p>
+        </div>
+        <div id="devotionalFilters" class="filter-bar" role="group" aria-label="Filter devotionals by category"></div>
+        <div id="devotionalsGrid" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- 2. Video & Audio Sermons -->
+    <section id="sermons" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Watch &amp; Listen</span>
+          <h2>Video &amp; Audio Sermons</h2>
+          <p>Uplifting teachings organized by topic and format so you can learn on the go.</p>
+        </div>
+        <div class="filter-toolbar">
+          <div id="sermonFormatTabs" class="segmented-control" role="tablist" aria-label="Filter sermons by format">
+            <button type="button" class="seg-btn active" data-format="All" role="tab">All Formats</button>
+            <button type="button" class="seg-btn" data-format="video" role="tab">Video</button>
+            <button type="button" class="seg-btn" data-format="audio" role="tab">Audio</button>
+          </div>
+          <div id="sermonFilters" class="filter-bar compact" role="group" aria-label="Filter sermons by category"></div>
+        </div>
+        <div id="sermonsGrid" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive Prayer Wall -->
+    <section id="prayer-wall" class="section">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-tag">Pray Together</span>
+            <h2>Interactive Prayer Wall</h2>
+            <p class="section-subtitle">Stand in faith with others, celebrate answered prayers, or share your own request.</p>
+          </div>
+          <button type="button" class="btn btn-primary" id="togglePrayerFormBtn">+ Share a Prayer</button>
+        </div>
+
+        <!-- Collapsible Prayer Request Form -->
+        <form id="prayerForm" class="card prayer-form" hidden>
+          <h3>Share a Prayer Request or Praise Report</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="prayerAuthor">Your Name (optional)</label>
+              <input type="text" id="prayerAuthor" placeholder="Anonymous" maxlength="40" />
+            </div>
+            <div class="form-group">
+              <label for="prayerCategory">Category</label>
+              <select id="prayerCategory">
+                <option value="Guidance & Wisdom">Guidance &amp; Wisdom</option>
+                <option value="Healing & Health">Healing &amp; Health</option>
+                <option value="Family & Friends">Family &amp; Friends</option>
+                <option value="Spiritual Growth">Spiritual Growth</option>
+                <option value="Praise & Thanksgiving">Praise &amp; Thanksgiving</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="prayerRequest">Prayer Request</label>
+            <textarea id="prayerRequest" rows="3" required maxlength="500" placeholder="Write how our community can pray with you..."></textarea>
+          </div>
+          <label class="checkbox-label">
+            <input type="checkbox" id="prayerIsAnswered" />
+            Mark this as an Answered Prayer / Praise Report
+          </label>
+          <p class="form-hint">Requests you post appear instantly on your device. Admins can also publish community prayers permanently through Pages CMS.</p>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Post to Prayer Wall</button>
+            <button type="button" class="btn btn-outline" id="cancelPrayerFormBtn">Cancel</button>
+          </div>
+        </form>
+
+        <div id="prayerFilters" class="filter-bar" role="group" aria-label="Filter prayers by category"></div>
+        <div id="prayersGrid" class="cards-grid cards-grid-2"></div>
+      </div>
+    </section>
+
+    <!-- 4. Scripture Memory Tools -->
+    <section id="scripture-memory" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Hide the Word in Your Heart</span>
+          <h2>Scripture Memory Studio</h2>
+          <p>Switch between flashcards, fill-in-the-blank practice, and first-letter cues to memorize verses with ease.</p>
+        </div>
+
+        <div id="scriptureFilters" class="filter-bar centered" role="group" aria-label="Filter scripture verses"></div>
+
+        <div class="memory-studio">
+          <div class="memory-progress-row">
+            <span id="memoryCounter">Verse 1 of 5</span>
+            <div class="progress-track" aria-label="Scripture mastery progress">
+              <div id="memoryProgressBar" class="progress-fill"></div>
+            </div>
+            <span id="masteredCount">0 Mastered</span>
+          </div>
+
+          <div class="segmented-control centered" role="tablist" aria-label="Memory practice mode">
+            <button type="button" class="seg-btn active" data-mode="flashcard">Flashcard</button>
+            <button type="button" class="seg-btn" data-mode="blanks">Fill-in-the-Blanks</button>
+            <button type="button" class="seg-btn" data-mode="initials">First Letters</button>
+          </div>
+
+          <div class="memory-card" id="memoryCard" tabindex="0" aria-live="polite">
+            <span class="card-badge" id="memoryCategoryBadge">Faith &amp; Trust</span>
+            <h3 class="memory-reference" id="memoryReference">Proverbs 3:5-6 (KJV)</h3>
+            <p class="memory-text" id="memoryText"></p>
+            <p class="memory-tip" id="memoryTip"></p>
+            <div class="memory-card-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="revealMemoryBtn">Reveal / Hide Full Verse</button>
+              <button type="button" class="btn btn-gold btn-sm" id="markMasteredBtn">Mark as Mastered</button>
+            </div>
+          </div>
+
+          <div class="memory-nav">
+            <button type="button" class="btn btn-outline" id="prevVerseBtn">← Previous</button>
+            <button type="button" class="btn btn-primary" id="nextVerseBtn">Next Verse →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Images with Content & Daily Inspirational Quotes -->
+    <section id="quotes" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Visual Encouragement</span>
+          <h2>Inspirational Quotes &amp; Visuals</h2>
+          <p>Shareable reflections and uplifting imagery designed to bring light to your day.</p>
+        </div>
+        <div id="quoteFilters" class="filter-bar" role="group" aria-label="Filter quotes by category"></div>
+        <div id="quotesGrid" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. Community Small Groups & Event Hosting -->
+    <section id="groups-events" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Fellowship &amp; Gatherings</span>
+          <h2>Small Groups &amp; Hosted Events</h2>
+          <p>Connect with believers in welcoming circles and stay updated on upcoming gatherings.</p>
+        </div>
+
+        <div class="segmented-control centered" role="tablist" aria-label="Switch between small groups and events">
+          <button type="button" class="seg-btn active" data-community="groups" role="tab">Small Groups</button>
+          <button type="button" class="seg-btn" data-community="events" role="tab">Hosted Events</button>
+        </div>
+
+        <div id="communityGrid" class="cards-grid" style="margin-top: 1.75rem;"></div>
+      </div>
+    </section>
+
+    <!-- Offline & Install App Banner -->
+    <section class="section pwa-cta-section">
+      <div class="container pwa-cta-card">
+        <div class="pwa-cta-copy">
+          <span class="section-tag light">Take AIM Anywhere</span>
+          <h2>Install AIM for Offline Reading &amp; Daily Reminders</h2>
+          <p>Save devotionals, prayers, and memory verses right to your home screen — even when your connection drops.</p>
+        </div>
+        <div class="pwa-cta-actions">
+          <button type="button" class="btn btn-gold" id="installBtnBottom">Install AIM App</button>
+          <button type="button" class="btn btn-outline-light" id="notifyBtnBottom">Set Daily Reminder</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Peaceful Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="logo.svg" alt="AIM Logo" class="footer-logo" />
+        <div>
+          <strong>AIM — Learn • Live • Lift</strong>
+          <p>Helping people relate to, learn about, and be drawn near to Christ.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#devotionals">Devotionals</a>
+        <a href="#sermons">Sermons</a>
+        <a href="#prayer-wall">Prayer Wall</a>
+        <a href="#scripture-memory">Scripture</a>
+        <a href="#quotes">Quotes</a>
+        <a href="#groups-events">Community</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear"></span> AIM. Built with love &amp; managed via Pages CMS.</span>
+    </div>
+  </footer>
+
+  <!-- Devotional Reader Modal -->
+  <div class="modal" id="devotionalModal" role="dialog" aria-modal="true" aria-labelledby="devModalTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close reader">&times;</button>
+      <div id="devModalCover" class="modal-cover"></div>
+      <div class="modal-body">
+        <div class="card-meta">
+          <span class="card-badge" id="devModalCategory"></span>
+          <span class="pillar-mini" id="devModalPillar"></span>
+          <span id="devModalDate"></span>
+        </div>
+        <h2 id="devModalTitle"></h2>
+        <p class="modal-scripture" id="devModalScripture"></p>
+        <p class="modal-author" id="devModalAuthor"></p>
+        <div id="devModalContent" class="rich-content"></div>
+        <div class="modal-footer-actions">
+          <button type="button" class="btn btn-gold btn-sm" id="saveDevotionalBtn">Bookmark Offline</button>
+          <button type="button" class="btn btn-outline btn-sm" id="shareDevotionalBtn">Copy Reflection</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sermon Audio / Video Player Modal -->
+  <div class="modal" id="sermonModal" role="dialog" aria-modal="true" aria-labelledby="sermonModalTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-lg">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close sermon player">&times;</button>
+      <div class="modal-body">
+        <div class="card-meta">
+          <span class="card-badge" id="sermonModalType"></span>
+          <span id="sermonModalCategory"></span>
+          <span id="sermonModalDuration"></span>
+        </div>
+        <h2 id="sermonModalTitle"></h2>
+        <p class="modal-author" id="sermonModalSpeaker"></p>
+        <div id="sermonPlayerHost" class="player-host"></div>
+        <p id="sermonModalDescription" class="modal-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notification / Daily Reminder Modal -->
+  <div class="modal" id="reminderModal" role="dialog" aria-modal="true" aria-labelledby="reminderTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-sm">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close reminders">&times;</button>
+      <div class="modal-body">
+        <h2 id="reminderTitle">Daily Reminders &amp; Notifications</h2>
+        <p class="modal-desc">Enable uplifting reminders so you never miss a moment with today’s devotional and verse.</p>
+        <p class="status-pill" id="notificationStatus">Permission status: Checking...</p>
+        <div class="form-group">
+          <label for="reminderTime">Preferred reminder time</label>
+          <input type="time" id="reminderTime" value="07:00" />
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn btn-primary" id="enableNotificationsBtn">Enable Notifications</button>
+          <button type="button" class="btn btn-outline" id="testNotificationBtn">Send Test Notification</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Small Group / Event RSVP Modal -->
+  <div class="modal" id="communityModal" role="dialog" aria-modal="true" aria-labelledby="communityModalTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-sm">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close form">&times;</button>
+      <div class="modal-body">
+        <h2 id="communityModalTitle">Connect with AIM</h2>
+        <p id="communityModalDesc" class="modal-desc"></p>
+        <form id="rsvpForm">
+          <div class="form-group">
+            <label for="rsvpName">Full Name</label>
+            <input type="text" id="rsvpName" required placeholder="Your name" />
+          </div>
+          <div class="form-group">
+            <label for="rsvpContact">Email or Phone</label>
+            <input type="text" id="rsvpContact" required placeholder="How should we reach you?" />
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Confirm Interest</button>
+            <button type="button" class="btn btn-outline" data-close-modal>Cancel</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Separated JavaScript -->
+  <script src="app.js" defer></script>
+</body>
+</html>
