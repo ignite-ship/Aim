@@ -1,0 +1,303 @@
+{
+  "siteSettings": {
+    "siteName": "AIM",
+    "tagline": "LEARN • LIVE • LIFT",
+    "announcement": "Welcome home to AIM — join us this week for our online prayer gathering and daily word study.",
+    "dailyQuote": "Grace is not just a shelter when storms arrive; it is the quiet strength that teaches our hearts to rest in Christ every single day.",
+    "dailyQuoteAuthor": "AIM Daily Reflection",
+    "dailyVerseRef": "Matthew 11:28 (KJV)",
+    "dailyVerseText": "Come unto me, all ye that labour and are heavy laden, and I will give you rest."
+  },
+  "devotionals": [
+    {
+      "id": "dev-001",
+      "title": "Anchored in Quiet Peace",
+      "date": "2026-12-25",
+      "pillar": "Live",
+      "category": "Peace & Comfort",
+      "scripture": "Isaiah 26:3 (KJV)",
+      "author": "AIM Editorial Team",
+      "image": "",
+      "summary": "Discovering steady peace when life feels crowded, noisy, or uncertain.",
+      "body": "When the world asks us to hurry, Jesus invites us to abide. Peace is rarely the absence of every challenge; it is the calm confidence that God is present right in the middle of our day.\n\n**Pause & Reflect**\nTake three slow breaths and release one worry you have been carrying since morning.\n\n**Today's Prayer**\nLord Jesus, steady my thoughts and anchor my heart in Your faithfulness. Teach me to walk calmly beside You today. Amen."
+    },
+    {
+      "id": "dev-002",
+      "title": "Building Faith on Solid Ground",
+      "date": "2026-12-24",
+      "pillar": "Learn",
+      "category": "Faith Foundations",
+      "scripture": "Proverbs 3:5-6 (KJV)",
+      "author": "Grace Kamau",
+      "image": "",
+      "summary": "Learning to trust God's direction even when we can only see the very next step.",
+      "body": "We often ask God for the entire map before taking a single step. Yet scripture reminds us that faith grows through daily trust—placing our confidence in His wisdom rather than our own certainty.\n\n**Action Step**\nWrite down one decision you are facing and commit it to God in honest prayer before acting.\n\n**Today's Prayer**\nFather, thank You that You never lose sight of my path. Give me courage to obey Your leading one step at a time. Amen."
+    },
+    {
+      "id": "dev-003",
+      "title": "Lifting One Another in Grace",
+      "date": "2026-12-23",
+      "pillar": "Lift",
+      "category": "Relationships & Grace",
+      "scripture": "Galatians 6:2 (KJV)",
+      "author": "David Ochieng",
+      "image": "",
+      "summary": "How small acts of kindness and intercession strengthen the entire community.",
+      "body": "Christ never intended for believers to walk alone. A brief message of encouragement, a listening ear, or a quiet prayer spoken for a friend can bring remarkable light into a weary week.\n\n**Action Step**\nReach out to one person today simply to remind them they are prayed for and appreciated."
+    },
+    {
+      "id": "dev-004",
+      "title": "Conversations That Draw Us Near",
+      "date": "2026-12-22",
+      "pillar": "Live",
+      "category": "Prayer & Intimacy",
+      "scripture": "Jeremiah 29:12 (KJV)",
+      "author": "AIM Editorial Team",
+      "image": "",
+      "summary": "Moving prayer from a quick checklist into an honest, ongoing friendship with God.",
+      "body": "Prayer does not require polished language. God welcomes simple honesty—our gratitude, our questions, and our quiet hopes. Every moment we turn our attention toward Him is a moment of drawing near."
+    }
+  ],
+  "sermons": [
+    {
+      "id": "ser-001",
+      "title": "The Rhythm of Grace in a Busy World",
+      "speaker": "Pastor Samuel Mwangi",
+      "date": "2026-12-20",
+      "mediaType": "video",
+      "pillar": "Live",
+      "category": "Christian Living",
+      "duration": "34 min",
+      "thumbnail": "",
+      "mediaFile": "",
+      "externalUrl": "",
+      "description": "A refreshing message on slowing down, renewing your spirit, and walking daily in the unforced rhythms of grace."
+    },
+    {
+      "id": "ser-002",
+      "title": "Knowing Christ Through the Gospels",
+      "speaker": "Rev. Hannah Njeri",
+      "date": "2026-12-13",
+      "mediaType": "audio",
+      "pillar": "Learn",
+      "category": "Biblical Studies",
+      "duration": "28 min",
+      "thumbnail": "",
+      "mediaFile": "",
+      "externalUrl": "",
+      "description": "Exploring how the stories and teachings of Jesus reveal God's compassion, truth, and welcoming heart."
+    },
+    {
+      "id": "ser-003",
+      "title": "Serving Others with Humble Joy",
+      "speaker": "Pastor Daniel Otieno",
+      "date": "2026-12-06",
+      "mediaType": "audio",
+      "pillar": "Lift",
+      "category": "Leadership & Service",
+      "duration": "31 min",
+      "thumbnail": "",
+      "mediaFile": "",
+      "externalUrl": "",
+      "description": "Practical encouragement for turning everyday talents into meaningful service for families and communities."
+    },
+    {
+      "id": "ser-004",
+      "title": "Why Prayer Changes Our Perspective",
+      "speaker": "Sister Ruth Wanjiku",
+      "date": "2026-11-29",
+      "mediaType": "video",
+      "pillar": "Live",
+      "category": "Worship & Prayer",
+      "duration": "26 min",
+      "thumbnail": "",
+      "mediaFile": "",
+      "externalUrl": "",
+      "description": "How steady prayer shifts our focus from worry to worship and deepens our peace in God."
+    }
+  ],
+  "quotes": [
+    {
+      "id": "qte-001",
+      "quote": "Stillness before God is never wasted time; it is where weary hearts recover their song.",
+      "reference": "AIM Encouragement",
+      "category": "Peace & Stillness",
+      "image": "",
+      "caption": "Begin your morning with five quiet minutes before opening your messages."
+    },
+    {
+      "id": "qte-002",
+      "quote": "When you feel too small for the road ahead, remember how faithful the One walking beside you is.",
+      "reference": "Daily Hope Series",
+      "category": "Strength in Christ",
+      "image": "",
+      "caption": "Carry this reminder into any challenge you face this week."
+    },
+    {
+      "id": "qte-003",
+      "quote": "A gentle word spoken in love can rebuild hope where discouragement lived for years.",
+      "reference": "Lift One Another",
+      "category": "Love & Compassion",
+      "image": "",
+      "caption": "Share an encouraging thought with a friend or family member today."
+    },
+    {
+      "id": "qte-004",
+      "quote": "Hope does not ignore the dark; it keeps trusting that sunrise belongs to God.",
+      "reference": "Morning Light",
+      "category": "Hope & Encouragement",
+      "image": "",
+      "caption": "Hold on to promise—God is still writing your story with mercy."
+    }
+  ],
+  "scriptures": [
+    {
+      "id": "scr-001",
+      "reference": "Proverbs 3:5-6",
+      "version": "KJV",
+      "category": "Faith & Trust",
+      "text": "Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths.",
+      "reflection": "Focus on the three action words: Trust, Acknowledge, and He shall direct."
+    },
+    {
+      "id": "scr-002",
+      "reference": "John 14:27",
+      "version": "KJV",
+      "category": "Peace & Anxiety",
+      "text": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.",
+      "reflection": "Picture Christ gently handing you His lasting peace."
+    },
+    {
+      "id": "scr-003",
+      "reference": "Joshua 1:9",
+      "version": "KJV",
+      "category": "Strength & Courage",
+      "text": "Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.",
+      "reflection": "Notice the reason for courage: God's presence goes everywhere with you."
+    },
+    {
+      "id": "scr-004",
+      "reference": "1 John 4:19",
+      "version": "KJV",
+      "category": "Love & Forgiveness",
+      "text": "We love him, because he first loved us.",
+      "reflection": "A short, powerful verse to repeat anytime you need assurance."
+    },
+    {
+      "id": "scr-005",
+      "reference": "2 Corinthians 5:17",
+      "version": "KJV",
+      "category": "Identity in Christ",
+      "text": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.",
+      "reflection": "Remember that your story in Christ is defined by renewal and grace."
+    }
+  ],
+  "groups": [
+    {
+      "id": "grp-001",
+      "name": "Morning Word Circle",
+      "category": "Bible Study",
+      "leader": "Grace Kamau",
+      "schedule": "Wednesdays • 6:30 AM",
+      "format": "Online",
+      "image": "",
+      "description": "A warm, welcoming midweek scripture study focused on applying the Gospels to everyday life.",
+      "joinLink": "#groups-events"
+    },
+    {
+      "id": "grp-002",
+      "name": "Intercessors Prayer Fellowship",
+      "category": "Prayer Circle",
+      "leader": "Elder Peter Njoroge",
+      "schedule": "Fridays • 7:30 PM",
+      "format": "Hybrid",
+      "image": "",
+      "description": "Gathering together to pray over community requests, families, peace, and spiritual growth.",
+      "joinLink": "#groups-events"
+    },
+    {
+      "id": "grp-003",
+      "name": "Young Adults Connect",
+      "category": "Youth & Young Adults",
+      "leader": "Faith & Kevin",
+      "schedule": "Saturdays • 4:00 PM",
+      "format": "In-Person",
+      "image": "",
+      "description": "Honest faith conversations, friendship, mentoring, and uplifting fellowship for young adults.",
+      "joinLink": "#groups-events"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-001",
+      "title": "Evening of Worship & Quiet Prayer",
+      "date": "2027-01-08",
+      "time": "6:30 PM",
+      "category": "Worship Night",
+      "location": "Main Fellowship Hall & Live Stream",
+      "image": "",
+      "description": "Start the new year refreshed with acoustic worship, scripture reading, and guided community prayer.",
+      "rsvpLink": "#groups-events"
+    },
+    {
+      "id": "evt-002",
+      "title": "Foundations of Christian Living Seminar",
+      "date": "2027-01-16",
+      "time": "10:00 AM",
+      "category": "Seminar & Teaching",
+      "location": "Online & Community Centre",
+      "image": "",
+      "description": "An interactive session for new believers and anyone eager to deepen their daily walk with Christ.",
+      "rsvpLink": "#groups-events"
+    },
+    {
+      "id": "evt-003",
+      "title": "Neighbours Care Outreach Day",
+      "date": "2027-01-23",
+      "time": "9:00 AM",
+      "category": "Community Outreach",
+      "location": "Town Square Meeting Point",
+      "image": "",
+      "description": "Putting love into action through community visits, care baskets, and encouragement.",
+      "rsvpLink": "#groups-events"
+    }
+  ],
+  "prayers": [
+    {
+      "id": "pry-001",
+      "authorName": "Anonymous",
+      "category": "Guidance & Wisdom",
+      "request": "Please pray for clarity and peace as I prepare for a major career decision this coming month.",
+      "date": "2026-12-24",
+      "prayerCount": 14,
+      "isAnswered": false
+    },
+    {
+      "id": "pry-002",
+      "authorName": "Mary W.",
+      "category": "Praise & Thanksgiving",
+      "request": "Grateful to share that my father recovered well and is resting comfortably at home with our family!",
+      "date": "2026-12-22",
+      "prayerCount": 29,
+      "isAnswered": true
+    },
+    {
+      "id": "pry-003",
+      "authorName": "Joseph K.",
+      "category": "Healing & Health",
+      "request": "Asking the community to lift up my mother for renewed strength and steady healing this week.",
+      "date": "2026-12-20",
+      "prayerCount": 21,
+      "isAnswered": false
+    },
+    {
+      "id": "pry-004",
+      "authorName": "Esther M.",
+      "category": "Spiritual Growth",
+      "request": "Praying for a deeper hunger for scripture and discipline in my morning prayer life.",
+      "date": "2026-12-18",
+      "prayerCount": 11,
+      "isAnswered": false
+    }
+  ]
+}
